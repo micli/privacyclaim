@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LunaLink — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #1d1d1f;
+      --muted: #6e6e73;
+      --card: #f5f5f7;
+      --border: #d2d2d7;
+      --accent: #0071e3;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #161618;
+        --fg: #f5f5f7;
+        --muted: #a1a1a6;
+        --card: #222225;
+        --border: #3a3a3c;
+        --accent: #2997ff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 20px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin: 0 0 16px;
+    }
+    .lang-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .lang-btn {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--fg);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .lang-btn:hover {
+      border-color: var(--accent);
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+      font-weight: 600;
+    }
+    .policy-section {
+      display: none;
+    }
+    .policy-section.active {
+      display: block;
+    }
+    h2 {
+      margin-top: 28px;
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin: 20px 0;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>LunaLink Privacy Policy</h1>
+      <p class="subtitle">Effective Date: December 13, 2026</p>
+      <div class="lang-bar" role="tablist" aria-label="Language">
+        <button class="lang-btn" data-lang="en" onclick="setLang('en')">English</button>
+        <button class="lang-btn" data-lang="zh-Hans" onclick="setLang('zh-Hans')">简体中文</button>
+        <button class="lang-btn" data-lang="zh-Hant" onclick="setLang('zh-Hant')">繁體中文</button>
+        <button class="lang-btn" data-lang="es" onclick="setLang('es')">Español</button>
+        <button class="lang-btn" data-lang="fr" onclick="setLang('fr')">Français</button>
+      </div>
+    </header>
+
+    <!-- English -->
+    <section id="lang-en" class="policy-section" lang="en">
+      <div class="card">
+        <strong>Summary:</strong> LunaLink respects your privacy. We do not collect personal identity information, sell your data, or track you across other apps and websites.
+      </div>
+      <h2>1. Information Stored Locally on Your Mac</h2>
+      <p>To remember your display preferences (such as disconnect strategy and mirror/extend mode), LunaLink stores display profile settings locally on your Mac using macOS standard storage (<code>UserDefaults</code>). This may include hardware identifiers of connected displays (Vendor ID, Model ID, and Serial Number). This information never leaves your device.</p>
+
+      <h2>2. Anonymous Usage Analytics</h2>
+      <p>To improve app stability and understand feature usage, LunaLink may collect strictly anonymous, aggregated usage statistics, including:</p>
+      <ul>
+        <li>An anonymous, randomly generated app instance identifier (not linked to your Apple ID, name, or hardware serial number).</li>
+        <li>App version and macOS version.</li>
+        <li>Basic interaction events (such as opening the menu bar panel, toggling display controls, and session duration).</li>
+      </ul>
+      <p>You can opt out of anonymous usage analytics at any time in LunaLink’s settings.</p>
+
+      <h2>3. Information We Do Not Collect</h2>
+      <ul>
+        <li>We do not collect your name, email address, IP address, or Apple ID.</li>
+        <li>We do not capture screen content, keystrokes, or personal files.</li>
+        <li>We do not share or sell any data to third-party advertisers or data brokers.</li>
+      </ul>
+
+      <h2>4. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. Any updates will be posted on this page with an updated effective date.</p>
+
+      <h2>5. Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy, please reach out via <a href="https://github.com/msmicl/LunarLinkMac/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a>.</p>
+    </section>
+
+    <!-- 简体中文 -->
+    <section id="lang-zh-Hans" class="policy-section" lang="zh-Hans">
+      <div class="card">
+        <strong>核心摘要：</strong> LunaLink 高度重视您的隐私。我们不收集任何个人身份信息，不出售您的数据，也不会跨应用或跨网站追踪您的行为。
+      </div>
+      <h2>1. 仅在本地保存的信息</h2>
+      <p>为了记住您的显示器偏好设置（例如断开策略、镜像或扩展模式），LunaLink 会在您的 Mac 本地（通过 macOS 标准存储 <code>UserDefaults</code>）保存显示器配置档案，其中可能包含外接显示器的硬件识别信息（厂商 ID、型号 ID、序列号）。这些数据仅保留在您的设备本地，绝不会上传至任何服务器。</p>
+
+      <h2>2. 匿名使用统计</h2>
+      <p>为了改进产品体验与稳定性，LunaLink 可能会收集完全匿名的汇总使用数据，包括：</p>
+      <ul>
+        <li>本地随机生成的匿名实例标识符（不与您的 Apple ID、姓名或设备硬件序列号关联）。</li>
+        <li>应用版本号与 macOS 系统版本。</li>
+        <li>基础交互事件（如打开菜单栏面板、切换显示器控制操作以及使用时长）。</li>
+      </ul>
+      <p>您随时可以在 LunaLink 的设置中关闭“匿名使用统计”。</p>
+
+      <h2>3. 我们不会收集的信息</h2>
+      <ul>
+        <li>不会收集您的姓名、邮箱、IP 地址或 Apple ID。</li>
+        <li>不会录制或读取您的屏幕内容、键盘输入或个人文件。</li>
+        <li>不会向第三方广告商或数据经纪商共享、出售任何数据。</li>
+      </ul>
+
+      <h2>4. 隐私政策的变更</h2>
+      <p>我们可能会不时更新本隐私政策。任何更新都会发布在此页面，并同步更新顶部的生效日期。</p>
+
+      <h2>5. 联系我们</h2>
+      <p>如果您对本隐私政策有任何疑问，请通过 <a href="https://github.com/msmicl/LunarLinkMac/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a> 联系我们。</p>
+    </section>
+
+    <!-- 繁體中文 -->
+    <section id="lang-zh-Hant" class="policy-section" lang="zh-Hant">
+      <div class="card">
+        <strong>核心摘要：</strong> LunaLink 高度重視您的隱私。我們不會收集任何個人身分資訊、不會出售您的資料，也不會跨應用程式或網站追蹤您的行為。
+      </div>
+      <h2>1. 僅於本機儲存的資訊</h2>
+      <p>為了記住您的顯示器偏好設定（例如中斷策略、鏡像或延伸模式），LunaLink 會在您的 Mac 本機（透過 macOS 標準儲存機制 <code>UserDefaults</code>）儲存顯示器設定檔，其中可能包含外接顯示器的硬體識別資訊（廠商 ID、型號 ID、序號）。這些資料僅保留於您的裝置本機，絕不會上傳至任何伺服器。</p>
+
+      <h2>2. 匿名使用統計</h2>
+      <p>為了改善產品體驗與穩定性，LunaLink 可能會收集完全匿名的彙總使用資料，包含：</p>
+      <ul>
+        <li>本機隨機產生的匿名執行個體識別碼（不與您的 Apple ID、姓名或裝置硬體序號關聯）。</li>
+        <li>應用程式版本號與 macOS 系統版本。</li>
+        <li>基本互動事件（例如開啟選單列面板、切換顯示器控制操作以及使用時長）。</li>
+      </ul>
+      <p>您隨時可以在 LunaLink 的設定中關閉「匿名使用統計」。</p>
+
+      <h2>3. 我們不會收集的資訊</h2>
+      <ul>
+        <li>不會收集您的姓名、電子郵件、IP 位址或 Apple ID。</li>
+        <li>不會擷取或讀取您的螢幕內容、鍵盤輸入或個人檔案。</li>
+        <li>不會向第三方廣告商或資料仲介商分享、出售任何資料。</li>
+      </ul>
+
+      <h2>4. 隱私權政策的變更</h2>
+      <p>我們可能會不定期更新本隱私權政策。任何更新均會發佈於此頁面，並同步更新頂部的生效日期。</p>
+
+      <h2>5. 聯絡我們</h2>
+      <p>如果您對本隱私權政策有任何疑問，請透過 <a href="https://github.com/msmicl/LunarLinkMac/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a> 聯絡我們。</p>
+    </section>
+
+    <!-- Español -->
+    <section id="lang-es" class="policy-section" lang="es">
+      <div class="card">
+        <strong>Resumen:</strong> LunaLink respeta su privacidad. No recopilamos información de identidad personal, no vendemos sus datos ni le rastreamos en otras aplicaciones o sitios web.
+      </div>
+      <h2>1. Información almacenada localmente en su Mac</h2>
+      <p>Para recordar sus preferencias de pantalla (como la estrategia de desconexión y el modo espejo o extendido), LunaLink guarda los perfiles de pantalla localmente en su Mac mediante el almacenamiento estándar de macOS (<code>UserDefaults</code>). Esto puede incluir identificadores de hardware de las pantallas conectadas (ID de fabricante, ID de modelo y número de serie). Esta información nunca sale de su dispositivo.</p>
+
+      <h2>2. Estadísticas de uso anónimas</h2>
+      <p>Para mejorar la estabilidad de la aplicación y comprender el uso de las funciones, LunaLink puede recopilar estadísticas de uso estrictamente anónimas y agregadas, que incluyen:</p>
+      <ul>
+        <li>Un identificador de instancia aleatorio y anónimo (no vinculado a su Apple ID, nombre ni número de serie del hardware).</li>
+        <li>La versión de la aplicación y la versión de macOS.</li>
+        <li>Eventos básicos de interacción (como abrir el panel de la barra de menú, cambiar controles de pantalla y duración de la sesión).</li>
+      </ul>
+      <p>Puede desactivar las estadísticas de uso anónimas en cualquier momento desde los ajustes de LunaLink.</p>
+
+      <h2>3. Información que no recopilamos</h2>
+      <ul>
+        <li>No recopilamos su nombre, correo electrónico, dirección IP ni Apple ID.</li>
+        <li>No capturamos el contenido de la pantalla, pulsaciones de teclas ni archivos personales.</li>
+        <li>No compartimos ni vendemos datos a anunciantes ni intermediarios de datos.</li>
+      </ul>
+
+      <h2>4. Cambios en esta política</h2>
+      <p>Podemos actualizar esta Política de Privacidad ocasionalmente. Cualquier cambio se publicará en esta página con una nueva fecha de entrada en vigor.</p>
+
+      <h2>5. Contacto</h2>
+      <p>Si tiene preguntas sobre esta Política de Privacidad, contáctenos a través de <a href="https://github.com/msmicl/LunarLinkMac/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a>.</p>
+    </section>
+
+    <!-- Français -->
+    <section id="lang-fr" class="policy-section" lang="fr">
+      <div class="card">
+        <strong>Résumé :</strong> LunaLink respecte votre vie privée. Nous ne collectons aucune donnée personnelle, ne vendons pas vos données et ne vous suivons pas sur d’autres applications ou sites web.
+      </div>
+      <h2>1. Informations stockées localement sur votre Mac</h2>
+      <p>Pour mémoriser vos préférences d’affichage (telles que la stratégie de déconnexion et le mode miroir ou étendu), LunaLink enregistre les profils d’écran localement sur votre Mac via le stockage standard de macOS (<code>UserDefaults</code>). Cela peut inclure les identifiants matériels des écrans connectés (ID fabricant, ID modèle et numéro de série). Ces informations ne quittent jamais votre appareil.</p>
+
+      <h2>2. Statistiques d’utilisation anonymes</h2>
+      <p>Pour améliorer la stabilité de l’application et comprendre l’utilisation des fonctionnalités, LunaLink peut collecter des statistiques strictement anonymes et agrégées, notamment :</p>
+      <ul>
+        <li>Un identifiant d’instance aléatoire et anonyme (non lié à votre identifiant Apple, votre nom ou le numéro de série de votre appareil).</li>
+        <li>La version de l’application et la version de macOS.</li>
+        <li>Des événements d’interaction de base (ouverture du panneau de la barre des menus, actions de contrôle d’écran et durée de session).</li>
+      </ul>
+      <p>Vous pouvez désactiver ces statistiques anonymes à tout moment dans les réglages de LunaLink.</p>
+
+      <h2>3. Informations que nous ne collectons pas</h2>
+      <ul>
+        <li>Nous ne collectons ni votre nom, ni votre adresse e-mail, ni votre adresse IP, ni votre identifiant Apple.</li>
+        <li>Nous ne capturons ni le contenu de votre écran, ni vos frappes clavier, ni vos fichiers personnels.</li>
+        <li>Nous ne partageons ni ne vendons aucune donnée à des tiers ou des annonceurs.</li>
+      </ul>
+
+      <h2>4. Modifications de cette politique</h2>
+      <p>Nous pouvons mettre à jour cette politique de confidentialité occasionnellement. Toute mise à jour sera publiée sur cette page avec une date d’entrée en vigueur actualisée.</p>
+
+      <h2>5. Contact</h2>
+      <p>Pour toute question concernant cette politique de confidentialité, contactez-nous via <a href="https://github.com/msmicl/LunarLinkMac/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a>.</p>
+    </section>
+
+    <footer>
+      &copy; 2026 Michael Li — LunaLink. All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    function detectDefaultLang() {
+      const params = new URLSearchParams(window.location.search);
+      const queryLang = params.get("lang");
+      if (queryLang && document.getElementById("lang-" + queryLang)) {
+        return queryLang;
+      }
+      const nav = (navigator.language || "en").toLowerCase();
+      if (nav.startsWith("zh-hant") || nav.startsWith("zh-tw") || nav.startsWith("zh-hk") || nav.startsWith("zh-mo")) {
+        return "zh-Hant";
+      }
+      if (nav.startsWith("zh")) {
+        return "zh-Hans";
+      }
+      if (nav.startsWith("es")) {
+        return "es";
+      }
+      if (nav.startsWith("fr")) {
+        return "fr";
+      }
+      return "en";
+    }
+
+    function setLang(lang) {
+      document.querySelectorAll(".policy-section").forEach(el => {
+        el.classList.toggle("active", el.id === "lang-" + lang);
+      });
+      document.querySelectorAll(".lang-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.lang === lang);
+      });
+      document.documentElement.lang = lang;
+    }
+
+    setLang(detectDefaultLang());
+  </script>
+</body>
+</html>
